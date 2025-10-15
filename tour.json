@@ -1,0 +1,57 @@
+{
+  "default": {
+    "firstScene": "pano1"
+  },
+  "scenes": {
+    "pano1": {
+      "type": "equirectangular",
+      "panorama": "images/pano1.jpeg",
+      "hotSpots": [
+        {
+          "pitch": -35,
+          "yaw": 256.66961905926394,
+          "type": "scene",
+          "text": "Go to pano2",
+          "sceneId": "pano2",
+          "id": "pano1_to_pano2"
+        }
+      ]
+    },
+    "pano2": {
+      "type": "equirectangular",
+      "panorama": "images/pano2.jpeg",
+      "hotSpots": [
+        {
+          "pitch": -35,
+          "yaw": 0.0,
+          "type": "scene",
+          "text": "Go to pano3",
+          "sceneId": "pano3",
+          "id": "pano2_to_pano3"
+        },
+        {
+          "pitch": -35,
+          "yaw": 76.66961905926391,
+          "type": "scene",
+          "text": "Go to pano1",
+          "sceneId": "pano1",
+          "id": "pano2_to_pano1"
+        }
+      ]
+    },
+    "pano3": {
+      "type": "equirectangular",
+      "panorama": "images/pano3.jpeg",
+      "hotSpots": [
+        {
+          "pitch": -35,
+          "yaw": 180.0,
+          "type": "scene",
+          "text": "Go to pano2",
+          "sceneId": "pano2",
+          "id": "pano3_to_pano2"
+        }
+      ]
+    }
+  }
+}
